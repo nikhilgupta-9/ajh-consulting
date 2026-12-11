@@ -47,16 +47,17 @@ RewriteRule ^our-people/?$ our-peoples.php [NC,L]
 RewriteRule ^insights/?$ insight-resources.php [NC,L]
 RewriteRule ^contact/?$ contactus.php [NC,L]
 
+# ---- Send /index, /index.php and /folder/index(.php) to the folder URL ----
+# Must run before the extensionless rewrite below, which serves /index as a
+# page of its own, and before the generic .php redirect.
+RewriteCond %{REQUEST_METHOD} =GET
+RewriteCond %{THE_REQUEST} \s/+((?:[^?\s]*/)?)index(?:\.php)?[?\s] [NC]
+RewriteRule ^ /%1 [L,R=301]
+
 # ---- Remove .php extension from URLs ----
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}\.php -f
 RewriteRule ^([^\.]+)$ $1.php [NC,L]
-
-# ---- Send /index, /index.php and /folder/index(.php) to the folder URL ----
-# Must run before the generic .php rule, which would turn /index.php into /index.
-RewriteCond %{REQUEST_METHOD} =GET
-RewriteCond %{THE_REQUEST} \s/+((?:[^?\s]*/)?)index(?:\.php)?[?\s] [NC]
-RewriteRule ^ /%1 [L,R=301]
 
 # ---- Redirect .php URLs to extension-less URLs ----
 # GET only: a 301 on a POST request gets replayed as GET by browsers/curl,
