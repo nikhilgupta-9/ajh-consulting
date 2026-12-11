@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'How We Work with Accounting Firms | get-accountant';
 $metaDescription = 'Our 5-step integration process for New Zealand CA and CPA practices: from mutual NDA and SOP alignment to dedicated white-label team production.';
 $pageHeading     = 'How We Work with Firms';
-$breadcrumbParent = ['label' => 'Accounting Firm Outsourcing', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting Firm Outsourcing', 'url' => 'services.php'];
 
 require __DIR__ . '/../../includes/header.php';
 require __DIR__ . '/../../includes/breadcrumb.php';
@@ -113,7 +113,7 @@ $firmSteps = [
                     <p class="disc" style="color: #cbd5e1; font-size: 16px; margin: 0;">Schedule a confidential 30-minute scoping discussion and request our standard mutual NDA.</p>
                 </div>
                 <div class="xl:w-4/12 lg:w-4/12 px-[15px] text-right mt_md--30 mt_sm--30">
-                    <a class="rts-btn btn-primary" href="contact.php" style="padding: 16px 36px; font-weight: 700;">Request Scoping Call <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact" style="padding: 16px 36px; font-weight: 700;">Request Scoping Call <i class="far fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>

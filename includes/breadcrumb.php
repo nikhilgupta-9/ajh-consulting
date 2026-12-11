@@ -74,7 +74,7 @@ $__parent = $breadcrumbParent ?? null;
                 <a href='<?php echo site_url('index.php'); ?>'>Home</a>
                 <span> / </span>
                 <?php if ($__parent): ?>
-                    <a href="<?php echo e($__parent['url']); ?>"><?php echo e($__parent['label']); ?></a>
+                    <a href="<?php echo e(clean_path($__parent['url'])); ?>"><?php echo e($__parent['label']); ?></a>
                     <span> / </span>
                 <?php endif; ?>
                 <a class='active' href='#'><?php echo e($pageHeading); ?></a>

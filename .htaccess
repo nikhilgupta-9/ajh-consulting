@@ -28,6 +28,13 @@ RewriteRule "(^|/)\." - [F]
 # RewriteCond %{HTTPS} off
 # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+# ---- One host: send www to the bare domain (live site only) ----
+RewriteCond %{HTTP_HOST} ^www\.get-accountant\.com$ [NC]
+RewriteRule ^ https://get-accountant.com%{REQUEST_URI} [L,R=301]
+
+# ---- XML sitemap for search engines (generated from the database) ----
+RewriteRule ^sitemap\.xml$ sitemap-xml.php [NC,L]
+
 # ---- Aliases matching client architecture diagram ----
 RewriteRule ^nz/accounting-firms/?$ nz/accounting-firm/ [NC,L]
 RewriteRule ^nz/accounting-firms/(.*)$ nz/accounting-firm/$1 [NC,L]
@@ -44,6 +51,12 @@ RewriteRule ^contact/?$ contactus.php [NC,L]
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}\.php -f
 RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+# ---- Send /index, /index.php and /folder/index(.php) to the folder URL ----
+# Must run before the generic .php rule, which would turn /index.php into /index.
+RewriteCond %{REQUEST_METHOD} =GET
+RewriteCond %{THE_REQUEST} \s/+((?:[^?\s]*/)?)index(?:\.php)?[?\s] [NC]
+RewriteRule ^ /%1 [L,R=301]
 
 # ---- Redirect .php URLs to extension-less URLs ----
 # GET only: a 301 on a POST request gets replayed as GET by browsers/curl,

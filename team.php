@@ -25,9 +25,9 @@ require __DIR__ . '/includes/header.php';
                 </div>
                 <div class="xl:w-1/2 px-[15px] lg:w-1/2 md:w-1/2 sm:w-full w-full">
                     <div class="bread-tag">
-                        <a href='index.php'>Home</a>
+                        <a href='<?php echo site_url(''); ?>'>Home</a>
                         <span> / </span>
-                        <a class='active' href='team.php'>Our Team</a>
+                        <a class='active' href='team'>Our Team</a>
                     </div>
                 </div>
             </div>
@@ -51,7 +51,7 @@ require __DIR__ . '/includes/header.php';
                 <div class="xl:w-1/4 px-[15px] lg:w-1/3 md:w-1/2 sm:w-1/2 w-full">
                     <div class="team-single-one-start">
                         <div class="team-image-area">
-                            <a href='team.php'>
+                            <a href='team'>
                                 <img src="<?php echo e($member['photo'] ?: 'assets/images/team/tm/' . $__photo . '.jpg'); ?>" alt="<?php echo e($member['name']); ?>">
                                 <div class="team-social">
                                     <div class="main">
@@ -67,7 +67,7 @@ require __DIR__ . '/includes/header.php';
                             </a>
                         </div>
                         <div class="single-details">
-                            <a href='team.php'>
+                            <a href='team'>
                                 <h3 class="title h5"><?php echo e($member['name']); ?></h3>
                             </a>
                             <p><?php echo e($member['designation']); ?></p>

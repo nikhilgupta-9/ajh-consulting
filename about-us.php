@@ -83,13 +83,13 @@ if ($pdo) {
                 <p class="about-section-sub">Whichever side of accounting you're on, our job is the same: give you accurate numbers and time back.</p>
             </div>
             <div class="about-paths-grid">
-                <a class="about-path-card" href="<?php echo site_url('nz/accounting/'); ?>">
+                <a class="about-path-card" href="<?php echo site_url('nz/accounting/services.php'); ?>">
                     <div class="about-path-icon"><i class="fas fa-building"></i></div>
                     <h3>For Businesses</h3>
                     <p>Day-to-day bookkeeping, GST returns, payroll and management reporting — so you can run your business instead of your spreadsheets.</p>
                     <span class="about-path-link">Explore Business Services <i class="far fa-arrow-right"></i></span>
                 </a>
-                <a class="about-path-card" href="<?php echo site_url('nz/accounting-firm/'); ?>">
+                <a class="about-path-card" href="<?php echo site_url('nz/accounting-firm/services.php'); ?>">
                     <div class="about-path-icon"><i class="fas fa-user-tie"></i></div>
                     <h3>For Accounting Firms</h3>
                     <p>Outsourced capacity for CA &amp; CPA practices — bookkeeping, year-end workpapers, financial statements and tax return preparation under your review.</p>

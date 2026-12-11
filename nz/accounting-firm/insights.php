@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'Insights for Accounting Firms | Practice Management & Scaling';
 $metaDescription = 'Practice management insights, staffing strategies, margin optimization, and cloud workflow guides for New Zealand CA and CPA leaders.';
 $pageHeading     = 'Insights for Accounting Firms';
-$breadcrumbParent = ['label' => 'Accounting Firm Outsourcing', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting Firm Outsourcing', 'url' => 'services.php'];
 
 $articles = [];
 if ($pdo = db()) {
@@ -105,7 +105,7 @@ require __DIR__ . '/../../includes/firm-outsourcing-subnav.php';
                     <p class="disc" style="color: #cbd5e1; font-size: 16px; margin: 0;">Speak directly with our partnership director under full mutual NDA.</p>
                 </div>
                 <div class="xl:w-4/12 lg:w-4/12 px-[15px] text-right mt_md--30 mt_sm--30">
-                    <a class="rts-btn btn-primary" href="contact.php" style="padding: 16px 36px; font-weight: 700;">Schedule Partner Meeting <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact" style="padding: 16px 36px; font-weight: 700;">Schedule Partner Meeting <i class="far fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>

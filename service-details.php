@@ -125,6 +125,8 @@ $breadcrumbParent = [
     'url'   => $branchHubUrl,
 ];
 
+// One indexable URL per service, whichever address was used to reach it.
+$canonicalUrl = site_url('service-details.php?slug=' . urlencode($service['slug']));
 require __DIR__ . '/includes/header.php';
 ?>
 <!-- Dedicated Service Details Stylesheet (Sticky form, Mobile PPC, FAQ) -->

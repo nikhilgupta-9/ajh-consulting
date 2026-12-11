@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'Outsourcing Services for Accounting Practices | get-accountant';
 $metaDescription = 'White-label accounts payable, receivable, payroll, GST workpapers, and year-end compliance outsourcing for New Zealand CA and CPA firms.';
 $pageHeading     = 'Outsourcing Services';
-$breadcrumbParent = ['label' => 'Accounting Firm Outsourcing', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting Firm Outsourcing', 'url' => 'services.php'];
 
 $services = [];
 if ($pdo = db()) {
@@ -109,7 +109,7 @@ require __DIR__ . '/../../includes/firm-outsourcing-subnav.php';
                     <p class="disc" style="color: #cbd5e1; font-size: 16px; margin: 0;">We invite firm partners to trial 2-3 sample GST returns or year-end jobs under complete NDA.</p>
                 </div>
                 <div class="xl:w-4/12 lg:w-4/12 px-[15px] text-right mt_md--30 mt_sm--30">
-                    <a class="rts-btn btn-primary" href="contact.php" style="padding: 16px 36px; font-weight: 700;">Request Pilot Batch <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact" style="padding: 16px 36px; font-weight: 700;">Request Pilot Batch <i class="far fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>

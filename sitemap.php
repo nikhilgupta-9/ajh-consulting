@@ -71,9 +71,9 @@ require __DIR__ . '/includes/header.php';
                 </div>
                 <div class="xl:w-1/2 px-[15px] lg:w-1/2 md:w-1/2 sm:w-full w-full">
                     <div class="bread-tag">
-                        <a href='index.php'>Home</a>
+                        <a href='<?php echo site_url(''); ?>'>Home</a>
                         <span> / </span>
-                        <a class='active' href='sitemap.php'>Sitemap</a>
+                        <a class='active' href='sitemap'>Sitemap</a>
                     </div>
                 </div>
             </div>
@@ -90,7 +90,7 @@ require __DIR__ . '/includes/header.php';
                         <ul style="list-style:none; padding:0; margin:0;">
                             <?php foreach ($links as $url => $label): ?>
                                 <li style="margin-bottom:12px;">
-                                    <a href="<?php echo e($url); ?>" style="color:inherit;">
+                                    <a href="<?php echo e(site_url($url)); ?>" style="color:inherit;">
                                         <i class="far fa-arrow-right" style="margin-right:8px; color:var(--color-primary);"></i><?php echo e($label); ?>
                                     </a>
                                 </li>

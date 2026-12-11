@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'Pricing Packages | New Zealand Accounting & Bookkeeping';
 $metaDescription = 'Transparent, fixed monthly accounting and bookkeeping packages for New Zealand small businesses. No hidden fees or hourly rate surprises.';
 $pageHeading     = 'Transparent Pricing';
-$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'services.php'];
 
 $plans = [];
 if ($pdo = db()) {
@@ -62,7 +62,7 @@ require __DIR__ . '/../../includes/breadcrumb.php';
                             <?php endforeach; ?>
                         </ul>
 
-                        <a class="rts-btn <?php echo $p['is_featured'] ? 'btn-primary' : 'btn-primary-alta'; ?> pricing-cta" href="contact.php">
+                        <a class="rts-btn <?php echo $p['is_featured'] ? 'btn-primary' : 'btn-primary-alta'; ?> pricing-cta" href="contact">
                             Get Started on <?php echo e($p['name']); ?> <i class="far fa-arrow-right"></i>
                         </a>
                     </div>
@@ -100,7 +100,7 @@ require __DIR__ . '/../../includes/breadcrumb.php';
                     <p class="disc" style="color: #cbd5e1; font-size: 15.5px; margin: 0;">Have higher transaction volume or complex multi-entity group structure? Contact us for a custom quote.</p>
                 </div>
                 <div class="xl:w-4/12 lg:w-4/12 px-[15px] text-right mt_md--30 mt_sm--30">
-                    <a class="rts-btn btn-primary" href="contact.php" style="padding: 16px 36px; font-weight: 700;">Request Custom Proposal <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact" style="padding: 16px 36px; font-weight: 700;">Request Custom Proposal <i class="far fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>

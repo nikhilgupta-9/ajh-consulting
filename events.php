@@ -43,6 +43,9 @@ if ($event && $pdo) {
 $pageHeading      = $event ? $event['title'] : 'Events & Webinars';
 $breadcrumbParent = $event ? ['label' => 'Events', 'url' => site_url('events.php')] : null;
 
+if ($event) {
+    $canonicalUrl = site_url('events.php?slug=' . urlencode($event['slug']));
+}
 require __DIR__ . '/includes/header.php';
 require __DIR__ . '/includes/breadcrumb.php';
 ?>

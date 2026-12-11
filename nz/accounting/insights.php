@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'Insights & Resources | get-accountant New Zealand';
 $metaDescription = 'Practical guides, New Zealand tax calendar deadlines, cash flow strategies, and cloud accounting tips for Kiwi small businesses.';
 $pageHeading     = 'Insights & Resources';
-$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'services.php'];
 
 $articles = [];
 if ($pdo = db()) {
@@ -102,7 +102,7 @@ require __DIR__ . '/../../includes/bookkeeping-subnav.php';
                     <p class="disc" style="color: #cbd5e1; font-size: 16px; margin: 0;">Speak with our New Zealand certified accounting team today.</p>
                 </div>
                 <div class="xl:w-4/12 lg:w-4/12 px-[15px] text-right mt_md--30 mt_sm--30">
-                    <a class="rts-btn btn-primary" href="contact.php" style="padding: 16px 36px; font-weight: 700;">Talk to an Advisor <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact" style="padding: 16px 36px; font-weight: 700;">Talk to an Advisor <i class="far fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>

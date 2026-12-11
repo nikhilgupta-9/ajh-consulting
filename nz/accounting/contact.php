@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'Contact Our New Zealand Bookkeeping Team | get-accountant';
 $metaDescription = 'Get in touch with our New Zealand accounting and bookkeeping team. Schedule a free consultation in Auckland or via video call.';
 $pageHeading     = 'Contact Us';
-$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'services.php'];
 
 $leadSaved = false;
 $errorMsg  = null;

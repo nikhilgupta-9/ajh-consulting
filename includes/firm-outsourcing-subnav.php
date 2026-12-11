@@ -21,7 +21,7 @@ $__foNav = [
                 $__isActive = ($currentPage === basename($__url) && $currentPage !== 'index.php') ||
                               ($__label === 'Home' && $currentPage === 'index.php');
                 ?>
-                <a href="<?php echo e($__url); ?>" class="branch-subnav-link<?php echo $__isActive ? ' active' : ''; ?>"><?php echo e($__label); ?></a>
+                <a href="<?php echo e(clean_path($__url)); ?>" class="branch-subnav-link<?php echo $__isActive ? ' active' : ''; ?>"><?php echo e($__label); ?></a>
             <?php endforeach; ?>
         </div>
     </div>

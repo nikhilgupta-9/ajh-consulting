@@ -137,7 +137,7 @@ assert_test("Navbar Company submenu includes micro-icons", strpos($hp, 'fa-build
 
 // Verify "Explore Business Services" CTA redirects to nz/accounting/services.php
 $exploreBtnMatch = preg_match('/<a[^>]+href="([^"]+)"[^>]*>\s*Explore Business Services/i', $hp, $btnMatches);
-assert_test("Homepage 'Explore Business Services' links to accounting services page", $exploreBtnMatch && strpos($btnMatches[1], 'nz/accounting/services.php') !== false);
+assert_test("Homepage 'Explore Business Services' links to accounting services page", $exploreBtnMatch && strpos($btnMatches[1], 'nz/accounting/services') !== false);
 
 // Verify dynamic reflection of admin service additions
 $pdo->exec("INSERT INTO services (title, slug, branch, sort_order) VALUES ('_Automated Dynamic Test Service_', 'test-dyn-srv', 'bookkeeping', 99)");

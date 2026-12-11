@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'Bookkeeping & Tax FAQs | get-accountant New Zealand';
 $metaDescription = 'Answers to frequently asked questions about bookkeeping, GST returns, Xero software setup, IRD compliance and payroll for New Zealand businesses.';
 $pageHeading     = 'Frequently Asked Questions';
-$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'services.php'];
 
 // Admin-managed FAQs grouped dynamically by category
 $faqCategories = [];
@@ -66,7 +66,7 @@ require __DIR__ . '/../../includes/breadcrumb.php';
                 <h4>Still have questions about your specific business?</h4>
                 <p>Our New Zealand accountants are available for a friendly, no-obligation conversation.</p>
                 <div class="faq-cta-actions">
-                    <a class="rts-btn btn-primary" href="contact.php">Schedule Consultation <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact">Schedule Consultation <i class="far fa-arrow-right"></i></a>
                     <a class="rts-btn btn-primary-alta" href="tel:+6498010123" style="border: 2px solid #0f172a; color: #0f172a;"><i class="fas fa-phone-alt"></i> Call +64 9 801 0123</a>
                 </div>
             </div>

@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'Why Partner With Us | Accounting Firm Outsourcing Advantage';
 $metaDescription = 'Why New Zealand accounting practices partner with get-accountant: 40-50% cost savings, elimination of talent bottlenecks, and zero poaching guarantee.';
 $pageHeading     = 'Why Partner With Us';
-$breadcrumbParent = ['label' => 'Accounting Firm Outsourcing', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting Firm Outsourcing', 'url' => 'services.php'];
 
 require __DIR__ . '/../../includes/header.php';
 require __DIR__ . '/../../includes/breadcrumb.php';
@@ -133,7 +133,7 @@ $benefits = [
                     <p class="disc" style="color: #cbd5e1; font-size: 16px; margin: 0;">Schedule a partner-to-partner consultation under full NDA.</p>
                 </div>
                 <div class="xl:w-4/12 lg:w-4/12 px-[15px] text-right mt_md--30 mt_sm--30">
-                    <a class="rts-btn btn-primary" href="contact.php" style="padding: 16px 36px; font-weight: 700;">Schedule Partner Meeting <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact" style="padding: 16px 36px; font-weight: 700;">Schedule Partner Meeting <i class="far fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>
