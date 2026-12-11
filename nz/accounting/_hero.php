@@ -35,10 +35,10 @@
                         <p class="pre-title">
                             <span>100% IRD COMPLIANT</span> ZERO PENALTIES
                         </p>
-                        <h1 class="title">
+                        <h2 class="title">
                             Effortless <span>GST &amp; Payroll</span> <br>
                             Filed On Time, Always
-                        </h1>
+                        </h2>
                         <p class="disc banner-para">
                             Say goodbye to late IRD filing stress and provisional tax surprises. We schedule, compute, and lodge all your returns ahead of time with comprehensive workpaper backing.
                         </p>
@@ -61,10 +61,10 @@
                         <p class="pre-title">
                             <span>CLOUD AUTOMATION</span> XERO &amp; MYOB GOLD
                         </p>
-                        <h1 class="title">
+                        <h2 class="title">
                             Real-Time <span>Financial Clarity</span> <br>
                             At Your Fingertips
-                        </h1>
+                        </h2>
                         <p class="disc banner-para">
                             Automate receipt processing with Dext, connect live bank feeds, and receive monthly management reports that reveal exactly where your cash flow and profits are heading.
                         </p>

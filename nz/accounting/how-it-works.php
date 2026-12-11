@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'How It Works | Onboarding & Ongoing Bookkeeping Process';
 $metaDescription = 'Our simple 4-step onboarding and ongoing bookkeeping process for New Zealand businesses: from initial consultation to proactive IRD compliance.';
 $pageHeading     = 'How It Works';
-$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'services.php'];
 
 require __DIR__ . '/../../includes/header.php';
 require __DIR__ . '/../../includes/breadcrumb.php';
@@ -127,7 +127,7 @@ $steps = [
                     <p class="disc" style="color: #cbd5e1; font-size: 16px; margin: 0;">Schedule your free 20-minute discovery call with our Auckland accounting team.</p>
                 </div>
                 <div class="xl:w-4/12 lg:w-4/12 px-[15px] text-right mt_md--30 mt_sm--30">
-                    <a class="rts-btn btn-primary" href="contact.php" style="padding: 16px 36px; font-weight: 700;">Start Your Free Assessment <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact" style="padding: 16px 36px; font-weight: 700;">Start Your Free Assessment <i class="far fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>

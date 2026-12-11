@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'New Zealand Accounting & Bookkeeping Services';
 $metaDescription = 'Explore our full suite of accounting, bookkeeping, GST returns, payroll and tax advisory services for New Zealand businesses.';
 $pageHeading     = 'Our Services';
-$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'services.php'];
 
 $services = [];
 if ($pdo = db()) {
@@ -99,7 +99,7 @@ require __DIR__ . '/../../includes/bookkeeping-subnav.php';
                     <p class="disc" style="color: #cbd5e1; font-size: 16px; margin: 0;">Book a complimentary 20-minute consultation. We will audit your current setup and recommend the right package.</p>
                 </div>
                 <div class="xl:w-4/12 lg:w-4/12 px-[15px] text-right mt_md--30 mt_sm--30">
-                    <a class="rts-btn btn-primary" href="contact.php" style="padding: 16px 36px; font-weight: 700;">Talk to an Accountant <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact" style="padding: 16px 36px; font-weight: 700;">Talk to an Accountant <i class="far fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>

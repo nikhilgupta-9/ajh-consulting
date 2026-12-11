@@ -33,6 +33,8 @@ $pageTitle       = $page['title'];
 $metaDescription = strip_tags((string) $page['content']);
 $metaDescription = mb_substr($metaDescription, 0, 160);
 
+// privacy-policy.php and terms-of-use.php are the public addresses for these pages.
+$canonicalUrl = site_url($page['slug'] . '.php');
 require __DIR__ . '/includes/header.php';
 ?>
 
@@ -45,9 +47,9 @@ require __DIR__ . '/includes/header.php';
                 </div>
                 <div class="xl:w-1/2 px-[15px] lg:w-1/2 md:w-1/2 sm:w-full w-full">
                     <div class="bread-tag">
-                        <a href='index.php'>Home</a>
+                        <a href='<?php echo site_url(''); ?>'>Home</a>
                         <span> / </span>
-                        <a class='active' href='legal.php?slug=<?php echo urlencode($slug); ?>'><?php echo e($page['title']); ?></a>
+                        <a class='active' href='legal?slug=<?php echo urlencode($slug); ?>'><?php echo e($page['title']); ?></a>
                     </div>
                 </div>
             </div>

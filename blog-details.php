@@ -57,6 +57,8 @@ $post['content'] = preg_replace_callback(
     (string) ($post['content'] ?? '')
 );
 
+// Point every variant (no slug, unknown slug) at the post actually shown.
+$canonicalUrl = $post['slug'] !== '' ? site_url('blog-details.php?slug=' . urlencode($post['slug'])) : null;
 require __DIR__ . '/includes/header.php';
 ?>
 <link rel="stylesheet" href="<?php echo site_url('assets/css/blog.css'); ?>">
@@ -132,8 +134,8 @@ require __DIR__ . '/includes/header.php';
                         <h3>Categories</h3>
                         <ul class="blog-sidebar-categories">
                             <li><a href="<?php echo site_url('nz/accounting/services.php'); ?>">Bookkeeping &amp; Payroll <i class="far fa-long-arrow-right"></i></a></li>
-                            <li><a href="<?php echo site_url('nz/accounting/'); ?>">Tax Preparation &amp; Filing <i class="far fa-long-arrow-right"></i></a></li>
-                            <li><a href="<?php echo site_url('nz/accounting-firm/'); ?>">Accounting Firm Outsourcing <i class="far fa-long-arrow-right"></i></a></li>
+                            <li><a href="<?php echo site_url('nz/accounting/services.php'); ?>">Tax Preparation &amp; Filing <i class="far fa-long-arrow-right"></i></a></li>
+                            <li><a href="<?php echo site_url('nz/accounting-firm/services.php'); ?>">Accounting Firm Outsourcing <i class="far fa-long-arrow-right"></i></a></li>
                             <li><a href="<?php echo site_url('nz/accounting/industries.php'); ?>">Industries We Support <i class="far fa-long-arrow-right"></i></a></li>
                         </ul>
                     </div>

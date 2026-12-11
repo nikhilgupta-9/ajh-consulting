@@ -33,9 +33,9 @@ require __DIR__ . '/includes/header.php';
                 </div>
                 <div class="xl:w-1/2 px-[15px] lg:w-1/2 md:w-1/2 sm:w-full w-full">
                     <div class="bread-tag">
-                        <a href='index.php'>Home</a>
+                        <a href='<?php echo site_url(''); ?>'>Home</a>
                         <span> / </span>
-                        <a class='active' href='our-service.php'><?php echo e($pageContent['heading'] ?: 'Our Services'); ?></a>
+                        <a class='active' href='our-service'><?php echo e($pageContent['heading'] ?: 'Our Services'); ?></a>
                     </div>
                 </div>
             </div>
@@ -79,14 +79,14 @@ require __DIR__ . '/includes/header.php';
                 <!-- single service area -->
                 <div class="xl:w-1/3 px-[15px] md:w-1/2 sm:w-full w-full pb--140 pb_md--100">
                     <div class="service-two-inner">
-                        <a class='thumbnail <?php echo $__thumbClass; ?>' href='service-details.php?slug=<?php echo urlencode($service['slug']); ?>'><img src="<?php echo e($service['image'] ?: 'assets/images/service/' . $__img . '.jpg'); ?>" alt="<?php echo e($service['title']); ?>"></a>
+                        <a class='thumbnail <?php echo $__thumbClass; ?>' href='service-details?slug=<?php echo urlencode($service['slug']); ?>'><img src="<?php echo e($service['image'] ?: 'assets/images/service/' . $__img . '.jpg'); ?>" alt="<?php echo e($service['title']); ?>"></a>
                         <div class="body-content">
                             <div class="hidden-area">
                                 <h3 class="title"><?php echo e($service['title']); ?></h3>
                                 <p class="dsic">
                                     <?php echo e($service['short_description']); ?>
                                 </p>
-                                <a class='rts-read-more-two color-primary' href='service-details.php?slug=<?php echo urlencode($service['slug']); ?>'>Read More<i class="far fa-arrow-right"></i></a>
+                                <a class='rts-read-more-two color-primary' href='service-details?slug=<?php echo urlencode($service['slug']); ?>'>Read More<i class="far fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>

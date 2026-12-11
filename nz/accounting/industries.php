@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'Industries We Support in New Zealand';
 $metaDescription = 'Specialized accounting and bookkeeping support for trades, retail, hospitality, professional services, healthcare and agriculture across New Zealand.';
 $pageHeading     = 'Industries We Support';
-$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting & Bookkeeping', 'url' => 'services.php'];
 
 require __DIR__ . '/../../includes/header.php';
 require __DIR__ . '/../../includes/breadcrumb.php';
@@ -128,7 +128,7 @@ $industries = [
                                 <?php endforeach; ?>
                             </ul>
                             <div style="border-top: 1px solid #f1f5f9; padding-top: 16px;">
-                                <a class="rts-read-more color-primary" href="contact.php" style="font-weight: 700; font-size: 14px; text-decoration: none;">Inquire for Your Sector <i class="far fa-arrow-right" style="margin-left: 6px;"></i></a>
+                                <a class="rts-read-more color-primary" href="contact" style="font-weight: 700; font-size: 14px; text-decoration: none;">Inquire for Your Sector <i class="far fa-arrow-right" style="margin-left: 6px;"></i></a>
                             </div>
                         </div>
                     </div>
@@ -147,7 +147,7 @@ $industries = [
                     <p class="disc" style="color: #cbd5e1; font-size: 16px; margin: 0;">We support many other Kiwi business categories. Contact us to discuss your operational workflow.</p>
                 </div>
                 <div class="xl:w-4/12 lg:w-4/12 px-[15px] text-right mt_md--30 mt_sm--30">
-                    <a class="rts-btn btn-primary" href="contact.php" style="padding: 16px 36px; font-weight: 700;">Discuss Your Requirements <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact" style="padding: 16px 36px; font-weight: 700;">Discuss Your Requirements <i class="far fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>

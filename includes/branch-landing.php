@@ -16,8 +16,8 @@
 
 $isFirm     = $branch === 'firm_outsourcing';
 $otherBranch = $isFirm ? 'bookkeeping' : 'firm_outsourcing';
-$bizUrl     = site_url('nz/accounting/');
-$firmUrl    = site_url('nz/accounting-firm/');
+$bizUrl     = site_url('nz/accounting/services.php');
+$firmUrl    = site_url('nz/accounting-firm/services.php');
 
 $servicesBy   = ['bookkeeping' => [], 'firm_outsourcing' => []];
 $testimonials = [];
@@ -448,7 +448,7 @@ if (!empty($heroFile)) {
                 <p><?php echo e($L['ctaText']); ?></p>
             </div>
             <div class="bl-btn-row" style="margin-top: 0;">
-                <a class="bl-btn bl-btn-primary" href="contact.php"><?php echo e($L['hero']['cta']); ?> <i class="far fa-arrow-right"></i></a>
+                <a class="bl-btn bl-btn-primary" href="contact"><?php echo e($L['hero']['cta']); ?> <i class="far fa-arrow-right"></i></a>
             </div>
         </div>
     </section>

@@ -232,7 +232,48 @@ function slugify(string $text): string
 /** Build a full site URL from a relative path. */
 function site_url(string $path = ''): string
 {
-    return APP_URL . '/' . ltrim($path, '/');
+    return APP_URL . '/' . clean_path(ltrim($path, '/'));
+}
+
+/**
+ * Turn a public page path into its clean, indexable form so internal links
+ * point straight at the final URL instead of a 301 (.htaccess redirects
+ * "page.php" to "page"):
+ *   about-us.php                       -> about-us
+ *   nz/accounting/index.php            -> nz/accounting/
+ *   service-details.php?slug=payroll   -> service-details?slug=payroll
+ * Admin, asset and upload paths are returned untouched.
+ */
+function clean_path(string $path): string
+{
+    if (preg_match('#^(admin|assets|uploads)/#', $path)) {
+        return $path;
+    }
+    $cut  = strcspn($path, '?#');
+    $page = substr($path, 0, $cut);
+    $rest = substr($path, $cut);
+    if (!preg_match('/\.php$/i', $page)) {
+        return $path;
+    }
+    $page = preg_replace('#(^|/)index\.php$#i', '$1', $page);
+    $page = preg_replace('/\.php$/i', '', $page);
+    return $page . $rest;
+}
+
+/**
+ * Canonical URL for the page being served. Built from the PHP file that is
+ * actually running (so aliases like /about or /contact point at one URL) and
+ * without any query string. Pages whose content depends on ?slug= should set
+ * $canonicalUrl themselves before including the header.
+ */
+function default_canonical_url(): string
+{
+    $script = $_SERVER['SCRIPT_NAME'] ?? '/index.php';
+    $base   = (string) (parse_url(APP_URL, PHP_URL_PATH) ?? '');
+    if ($base !== '' && strpos($script, $base) === 0) {
+        $script = substr($script, strlen($base));
+    }
+    return site_url(ltrim($script, '/'));
 }
 
 /**

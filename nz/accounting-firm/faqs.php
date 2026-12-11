@@ -4,7 +4,7 @@ require_once __DIR__ . '/../../config/config.php';
 $pageTitle       = 'Firm Outsourcing FAQs | Questions from Accounting Partners';
 $metaDescription = 'Answers to common questions from New Zealand accounting firm partners regarding white-label outsourcing, NDAs, workpaper quality and turnaround times.';
 $pageHeading     = 'Practice FAQs';
-$breadcrumbParent = ['label' => 'Accounting Firm Outsourcing', 'url' => 'index.php'];
+$breadcrumbParent = ['label' => 'Accounting Firm Outsourcing', 'url' => 'services.php'];
 
 // Admin-managed Practice FAQs grouped dynamically by category
 $firmFaqCategories = [];
@@ -66,7 +66,7 @@ require __DIR__ . '/../../includes/breadcrumb.php';
                 <h4>Have specific questions about your practice workflow?</h4>
                 <p>Our partnership director is available for a confidential 30-minute scoping discussion.</p>
                 <div class="faq-cta-actions">
-                    <a class="rts-btn btn-primary" href="contact.php">Schedule Partner Call <i class="far fa-arrow-right"></i></a>
+                    <a class="rts-btn btn-primary" href="contact">Schedule Partner Call <i class="far fa-arrow-right"></i></a>
                     <a class="rts-btn btn-primary-alta" href="mailto:partners@get-accountant.com" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); color: #fff;"><i class="fas fa-envelope"></i> partners@get-accountant.com</a>
                 </div>
             </div>

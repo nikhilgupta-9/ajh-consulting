@@ -39,9 +39,9 @@ require __DIR__ . '/includes/header.php';
                 </div>
                 <div class="xl:w-1/2 px-[15px] lg:w-1/2 md:w-1/2 sm:w-full w-full">
                     <div class="bread-tag">
-                        <a href='index.php'>Home</a>
+                        <a href='<?php echo site_url(''); ?>'>Home</a>
                         <span> / </span>
-                        <a class='active' href='our-peoples.php'>Our Peoples</a>
+                        <a class='active' href='our-peoples'>Our Peoples</a>
                     </div>
                 </div>
             </div>

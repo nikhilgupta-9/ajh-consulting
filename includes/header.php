@@ -17,9 +17,12 @@ $isBranchLocked  = (bool) preg_match('#/(nz|au)/#', $__requestPath);
 $userTrack       = $_COOKIE['ga_track'] ?? null;
 $showBizCol      = ($userTrack !== 'firm');
 $showFirmCol     = ($userTrack !== 'business');
-$firmHubUrl      = $isAuSection ? site_url('au/accounting-firm/') : site_url('nz/accounting-firm/');
-$bizHubUrl       = $isAuSection ? site_url('au/accounting/') : site_url('nz/accounting/');
+$firmHubUrl      = $isAuSection ? site_url('au/accounting-firm/') : site_url('nz/accounting-firm/services.php');
+$bizHubUrl       = $isAuSection ? site_url('au/accounting/') : site_url('nz/accounting/services.php');
 $navServices     = site_nav_services();
+$canonicalUrl    = $canonicalUrl ?? default_canonical_url();
+// Keep the "coming soon" Australia section and error pages out of Google until they have real content.
+$robotsMeta      = $robotsMeta ?? (preg_match('#/(au/|australia\.php$)#', $_SERVER['SCRIPT_NAME'] ?? '') ? 'noindex, follow' : null);
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -30,6 +33,10 @@ $navServices     = site_nav_services();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="<?php echo e($metaDescription); ?>">
     <title><?php echo e($pageTitle); ?> | <?php echo e(APP_NAME); ?></title>
+    <link rel="canonical" href="<?php echo e($canonicalUrl); ?>">
+<?php if ($robotsMeta): ?>
+    <meta name="robots" content="<?php echo e($robotsMeta); ?>">
+<?php endif; ?>
     <link rel="shortcut icon" type="image/x-icon" href="<?php echo site_url("assets/images/fav.png"); ?>">
     <link rel="stylesheet" href="<?php echo site_url("assets/css/plugins/swiper.min.css"); ?>">
     <link rel="stylesheet" href="<?php echo site_url("assets/css/plugins/fontawesome-5.css"); ?>">
