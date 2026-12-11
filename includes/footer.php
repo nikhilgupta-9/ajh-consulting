@@ -55,7 +55,7 @@ $socialLinks = array_filter([
                 <details class="site-footer-col" open>
                     <summary><h4>For Accounting Firms</h4></summary>
                     <ul>
-                        <li><a href="<?php echo site_url("nz/accounting-firm/"); ?>">Firm Outsourcing Support</a></li>
+                        <li><a href="<?php echo site_url("nz/accounting-firm/services.php"); ?>">Firm Outsourcing Support</a></li>
                         <li><a href="<?php echo site_url("service-details.php?slug=bookkeeping-reconciliations"); ?>">White-Label Bookkeeping Pods</a></li>
                         <li><a href="<?php echo site_url("service-details.php?slug=year-end-workpapers"); ?>">Year-End Workpaper Production</a></li>
                         <li><a href="<?php echo site_url("service-details.php?slug=tax-gst-preparation"); ?>">Tax Return &amp; GST Preparation</a></li>
@@ -68,7 +68,7 @@ $socialLinks = array_filter([
                 <details class="site-footer-col" open>
                     <summary><h4>For Businesses</h4></summary>
                     <ul>
-                        <li><a href="<?php echo site_url("nz/accounting/"); ?>">Accounting &amp; Bookkeeping</a></li>
+                        <li><a href="<?php echo site_url("nz/accounting/services.php"); ?>">Accounting &amp; Bookkeeping</a></li>
                         <li><a href="<?php echo site_url("service-details.php?slug=bookkeeping"); ?>">Cloud Bookkeeping &amp; Reconciliations</a></li>
                         <li><a href="<?php echo site_url("service-details.php?slug=tax-returns-gst"); ?>">GST Lodgement &amp; Tax Compliance</a></li>
                         <li><a href="<?php echo site_url("service-details.php?slug=payroll"); ?>">Payroll &amp; Wage Compliance</a></li>

@@ -272,7 +272,7 @@ $robotsMeta      = $robotsMeta ?? (preg_match('#/(au/|australia\.php$)#', $_SERV
                     <?php if ($isBranchLocked): ?>
                         <span class="country-toggle-btn active" style="color:#1c2539">🇳🇿 New Zealand</span>
                     <?php else: ?>
-                        <a href="<?php echo site_url("nz/accounting/"); ?>" class="country-toggle-btn<?php echo !$isAuSection ? ' active' : ''; ?>" style="color:#1c2539">🇳🇿 New Zealand</a>
+                        <a href="<?php echo site_url("nz/accounting/services.php"); ?>" class="country-toggle-btn<?php echo !$isAuSection ? ' active' : ''; ?>" style="color:#1c2539">🇳🇿 New Zealand</a>
                         <a href="<?php echo site_url("australia.php"); ?>" class="country-toggle-btn<?php echo $isAuSection ? ' active' : ''; ?>" style="color:#1c2539">🇦🇺 Australia <span style="font-size:9px; background:#e53935; color:#fff; padding:1px 5px; border-radius:8px;">Soon</span></a>
                     <?php endif; ?>
                 </div>
